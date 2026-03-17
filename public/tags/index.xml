@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>tags on Éclat d&#39;Or Nadia Luminai</title>
+    <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/</link>
+    <description>Recent content in tags on Éclat d&#39;Or Nadia Luminai</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 23 Jul 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/eclat-dor-nadia-luminai/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Archive</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/archive/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/archive/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bunny</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/bunny/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/bunny/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nature</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/nature/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/nature/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>People</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/people/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/people/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Space</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/space/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/space/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Work</title>
+      <link>http://localhost:1313/eclat-dor-nadia-luminai/tags/work/</link>
+      <pubDate>Sat, 23 Jul 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/eclat-dor-nadia-luminai/tags/work/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
